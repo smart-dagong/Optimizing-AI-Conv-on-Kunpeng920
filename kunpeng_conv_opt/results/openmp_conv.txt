@@ -1,0 +1,17 @@
+OpenMP convolution benchmark
+Input size:  4096 x 4096
+Output size: 4094 x 4094
+Repeat:      3
+CPU cores available by OpenMP: 4
+
+Direct single-thread time: 0.010440 s
+Direct checksum:           86402.844770
+
+Threads      Time(s)         Speedup         Checksum       
+------------------------------------------------------------
+1            0.010421        1.002           86402.844770   
+2            0.005770        1.810           86402.844770   
+4            0.007465        1.399           86402.844770   
+8            0.007076        1.475           86402.844770   
+16           0.007139        1.462           86402.844770   
+32           0.006927        1.507           86402.844770   

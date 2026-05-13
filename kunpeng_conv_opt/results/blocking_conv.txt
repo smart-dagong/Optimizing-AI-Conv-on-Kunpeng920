@@ -1,0 +1,14 @@
+Cache Blocking convolution benchmark
+Input size:  4096 x 4096
+Output size: 4094 x 4094
+Repeat:      3
+
+Direct convolution time: 0.011371 s
+Direct checksum:         86402.844770
+
+Tile         Time(s)         Speedup         Checksum       
+------------------------------------------------------------
+32           0.017930        0.634           86402.844770   
+64           0.021662        0.525           86402.844770   
+128          0.026163        0.435           86402.844770   
+256          0.022225        0.512           86402.844770   

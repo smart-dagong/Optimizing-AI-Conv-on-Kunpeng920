@@ -1,0 +1,6 @@
+Direct 3x3 convolution baseline
+Input size:  4096 x 4096
+Output size: 4094 x 4094
+Repeat:      3
+Average time: 0.011182 s
+Checksum:     86402.844770

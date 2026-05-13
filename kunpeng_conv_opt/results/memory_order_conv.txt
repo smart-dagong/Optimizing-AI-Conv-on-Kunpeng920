@@ -1,0 +1,10 @@
+Memory order convolution benchmark
+Input size:  4096 x 4096
+Output size: 4094 x 4094
+Repeat:      3
+
+Row-major convolution time:    0.010480 s
+Row-major checksum:            86402.844770
+Column-major convolution time: 0.133678 s
+Column-major checksum:         86402.844771
+Column / Row time ratio:       12.756x
